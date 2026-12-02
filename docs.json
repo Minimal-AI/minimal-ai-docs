@@ -24,6 +24,48 @@
             ]
           },
           {
+            "group": "Onboarding",
+            "icon": "route",
+            "pages": [
+              "onboarding/overview",
+              {
+                "group": "1. Prepare",
+                "icon": "plug",
+                "pages": [
+                  "onboarding/prepare/prepare-your-team",
+                  "onboarding/prepare/connect-your-systems",
+                  "onboarding/prepare/start-your-subscription"
+                ]
+              },
+              {
+                "group": "2. Onboard",
+                "icon": "brain",
+                "pages": [
+                  "onboarding/onboard/set-up-your-agent",
+                  "onboarding/onboard/write-your-first-protocols",
+                  "onboarding/onboard/test-in-the-playground"
+                ]
+              },
+              {
+                "group": "3. Feedback",
+                "icon": "comments",
+                "pages": [
+                  "onboarding/feedback/go-live-in-suggestion-mode",
+                  "onboarding/feedback/give-and-process-feedback",
+                  "onboarding/feedback/automate-your-first-topics"
+                ]
+              },
+              {
+                "group": "4. Actions",
+                "icon": "bolt",
+                "pages": [
+                  "onboarding/actions/choose-and-request-actions",
+                  "onboarding/actions/add-test-and-automate-actions"
+                ]
+              }
+            ]
+          },
+          {
             "group": "Integrations",
             "pages": [
               "set-up-and-integrations/integrations/overview",
@@ -131,14 +173,6 @@
             "pages": [
               "minimal-ai-mcp"
             ]
-          },
-          {
-            "group": "Starting with Minimal",
-            "pages": [
-              "untitled-page",
-              "untitled-page-2"
-            ],
-            "hidden": true
           }
         ]
       }
@@ -170,6 +204,16 @@
     {
       "source": "/llms-full.txt",
       "destination": "/llms.txt",
+      "permanent": true
+    },
+    {
+      "source": "/untitled-page",
+      "destination": "/onboarding/overview",
+      "permanent": true
+    },
+    {
+      "source": "/untitled-page-2",
+      "destination": "/onboarding/feedback/go-live-in-suggestion-mode",
       "permanent": true
     }
   ],
