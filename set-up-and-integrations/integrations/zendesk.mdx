@@ -73,3 +73,22 @@ Go to [Dashboard \> Integrations](https://gominimal.ai/dashboard/integrations), 
 <Warning>
   Never share your OAuth client secret or your Sunshine Conversations secret with third parties. Only paste them into Minimal AI's Zendesk integration.
 </Warning>
+## Replace your OAuth client
+
+If you delete the OAuth client in Zendesk or generate a new secret for it, Minimal AI can no longer sign in to Zendesk, and your agents stop reading and replying to tickets. You can give Minimal AI the new client details without reconnecting Zendesk. Your channels, agents and Sunshine Conversations keys stay as they are.
+
+<Info>
+  You need to be an admin of your Minimal AI organization to replace the OAuth client.
+</Info>
+
+<Steps>
+  <Step title="Get the new client details">
+    In Zendesk, go to **Apps and integrations \> APIs \> OAuth Clients**. Open your Minimal AI client, or create a new one as described in [Create your Zendesk OAuth client](#create-your-zendesk-oauth-client). Copy the **Unique identifier** and the **Secret**.
+  </Step>
+  <Step title="Open your Zendesk connection">
+    Go to [Dashboard \> Integrations](https://gominimal.ai/dashboard/integrations) and open your Zendesk connection.
+  </Step>
+  <Step title="Replace the client">
+    Under **OAuth client**, click **Replace OAuth client**, paste the **Client ID (Identifier)** and **Client secret**, then click **Check and save**. Minimal AI checks the new details with Zendesk before it saves them.
+  </Step>
+</Steps>
