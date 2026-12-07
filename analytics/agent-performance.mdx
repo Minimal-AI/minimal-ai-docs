@@ -5,47 +5,49 @@ description: "How the AI agent responds, and who handled your customer support c
 
 ## Overview
 
-The **Agent performance** page shows how the AI agent responds, and who handled your customer support conversations. You'll find it at [gominimal.ai/dashboard/agent-performance](https://gominimal.ai/dashboard/agent-performance).
+The **Agent performance** page shows how your AI agent is doing. You'll find it at [gominimal.ai/dashboard/agent-performance](https://gominimal.ai/dashboard/agent-performance).
 
-Three numbers give you the overview:
+It answers three questions:
 
-- **Direct resolution rate** tells you how often the agent knew how to answer.
-- **How the agent responds** shows what happened with each message the agent wrote.
-- **Who handled your customer support conversations** shows, for each conversation, whether the AI agent, your team, or both handled it.
+| Question | Where to look |
+|---|---|
+| How often do your customers get the agent's answer? | **Direct resolution rate** |
+| What happens to each message the agent writes? | **How the agent responds** |
+| Who takes care of your conversations? | **Who handled your customer support conversations** |
 
 ## Direct resolution rate
 
-**Direct resolution rate** is how often the agent knew how to answer: it sent the reply itself, or wrote a draft your team accepted. It is counted per agent message.
+**Direct resolution rate** is the share of the agent's messages where your customer got the agent's answer. Either the agent sent the reply itself, or your team sent the agent's draft with the same answer.
 
 **Direct resolution rate = ( Sent automatically + Draft accepted ) ÷ Agent messages**
 
-For example, if the agent wrote 10 messages, sent 6 itself, and your team accepted 2 of its drafts, the direct resolution rate is 80%.
+For example, say the agent wrote 10 messages. It sent 6 replies itself, and your team accepted 2 of its drafts. Your direct resolution rate is 8 out of 10, or **80%**.
 
-You can see the direct resolution rate for each topic, counted over the agent messages in that topic's conversations.
+The higher the rate, the more often the agent's answer is the one your customer receives.
 
-You can see the direct resolution rate for each protocol, counted over the agent messages that used it.
+You can also see the rate for each **topic**, which counts the agent messages in that topic's conversations, and for each **protocol**, which counts the agent messages that used it.
 
 ## How the agent responds
 
-**How the agent responds** shows what happened each time the agent responded. Every agent message is in one of four groups:
+Direct resolution rate gives you one number. **How the agent responds** shows what's behind it, by putting each message the agent wrote into one of four groups:
 
 | Response | What happened |
 |---|---|
 | **Sent automatically** | The agent replied to the customer itself |
-| **Draft accepted** | The agent wrote a draft, and your team sent it as it was, or gave the same answer in their own words |
-| **Draft changed** | The agent wrote a draft, and your team edited it, answered differently, or did not use it |
-| **Note only** | The agent escalated with an internal note for your team, and wrote nothing for the customer |
+| **Draft accepted** | The agent wrote a draft, and your team sent it as it was or gave the same answer in their own words |
+| **Draft changed** | The agent wrote a draft, and your team edited it, answered differently, or didn't use it |
+| **Note only** | The agent escalated with an internal note for your team, and didn't write to the customer |
 
-**Sent automatically** and **Draft accepted** together make up the direct resolution rate. Drafts your team has not answered yet are not counted.
+**Sent automatically** and **Draft accepted** together make up your direct resolution rate. Drafts your team hasn't answered yet aren't counted.
 
 ## Who handled your customer support conversations
 
-**Who handled your customer support conversations** is counted per conversation, and puts every conversation in exactly one group:
+The first two numbers look at single messages. **Who handled your customer support conversations** looks at whole conversations, and puts each one into one of three groups:
 
 | Group | What happened |
 |---|---|
-| **AI only** | The AI agent handled the conversation from start to finish. Nothing was escalated and your team did not reply |
+| **AI only** | The AI agent handled the conversation from start to finish. Nothing was escalated, and your team didn't reply |
 | **AI assisted** | The AI agent replied, drafted or escalated, and the conversation went to your team |
-| **Human only** | Your team handled the conversation alone. The AI agent was not involved |
+| **Human only** | Your team handled the conversation alone, without the AI agent |
 
 **Human only** is counted only when you view **All messages** for all agents.
