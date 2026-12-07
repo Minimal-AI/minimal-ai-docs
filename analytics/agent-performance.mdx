@@ -1,52 +1,29 @@
 ---
 title: "Agent performance"
-description: "The three numbers on the Agent performance page, explained simply with one example day"
+description: "How the AI agent responds, and who handled your customer support conversations"
 ---
 
 ## Overview
 
-The **Agent performance** page shows how the AI agent responds, and who handled your customer support conversations. Open it from the **Agent Performance** tab, or go to [gominimal.ai/dashboard/agent-performance](https://gominimal.ai/dashboard/agent-performance).
+The **Agent performance** page shows how the AI agent responds, and who handled your customer support conversations. You'll find it at [gominimal.ai/dashboard/agent-performance](https://gominimal.ai/dashboard/agent-performance).
 
-Three things tell you most of the story:
+Three numbers give you the overview:
 
-| Number | What it tells you |
-|---|---|
-| **Direct resolution rate** | How often the agent knew how to answer |
-| **How the agent responds** | What happened each time the agent responded |
-| **Who handled your customer support conversations** | Whether the AI agent, your team, or both handled each conversation |
-
-The page counts the conversations that started in the date range you pick. Click any segment, topic or protocol to see the conversations behind it.
-
-## An example day
-
-The customers and numbers in this example are made up. Here is a small online store on a normal morning, and four customers write in.
-
-- **Anna** asks where her order is. The agent looks up the order and replies with the tracking link. That's the whole conversation.
-- **Ben** wants to return a pair of shoes. The agent writes a draft with the return steps, and a teammate sends it as it is.
-- **Chloe** wants to change her delivery address. The agent writes a draft, and a teammate adds a new delivery date before sending it.
-- **David** asks about a wholesale order. Your team answers him, and the agent isn't involved.
-
-We'll use these four customers for every number below.
+- **Direct resolution rate** tells you how often the agent knew how to answer.
+- **How the agent responds** shows what happened with each message the agent wrote.
+- **Who handled your customer support conversations** shows, for each conversation, whether the AI agent, your team, or both handled it.
 
 ## Direct resolution rate
 
-**Direct resolution rate** is how often the agent knew how to answer: it sent the reply itself, or wrote a draft your team accepted.
+**Direct resolution rate** is how often the agent knew how to answer: it sent the reply itself, or wrote a draft your team accepted. It is counted per agent message.
 
 **Direct resolution rate = ( Sent automatically + Draft accepted ) ÷ Agent messages**
 
-In the example, the agent wrote three messages: one each for Anna, Ben and Chloe.
+For example, if the agent wrote 10 messages, sent 6 itself, and your team accepted 2 of its drafts, the direct resolution rate is 80%.
 
-- Anna's reply was **sent automatically**.
-- Ben's draft was **accepted**.
-- Chloe's draft was **changed**.
+You can see the direct resolution rate for each topic, counted over the agent messages in that topic's conversations.
 
-Two of the three messages were answered directly, so the direct resolution rate is **67%**.
-
-A draft is accepted when your team sent it as it was, or gave the same answer in their own words. Drafts your team has not answered yet are not counted.
-
-**By topic.** You can see the direct resolution rate for each topic, counted over the agent messages in that topic's conversations.
-
-**By protocol.** You can see the direct resolution rate for each protocol, counted over the agent messages that used it.
+You can see the direct resolution rate for each protocol, counted over the agent messages that used it.
 
 ## How the agent responds
 
@@ -59,15 +36,11 @@ A draft is accepted when your team sent it as it was, or gave the same answer in
 | **Draft changed** | The agent wrote a draft, and your team edited it, answered differently, or did not use it |
 | **Note only** | The agent escalated with an internal note for your team, and wrote nothing for the customer |
 
-In the example: Anna's reply was sent automatically, Ben's draft was accepted, and Chloe's draft was changed.
-
-**Sent automatically** and **Draft accepted** together make up the direct resolution rate.
-
-Switch between **All**, **Not escalated** and **Escalated** to see each part on its own. Under **Escalated**, a message sent automatically is one where the agent replied to the customer itself and escalated the conversation, for example to say a colleague takes over.
+**Sent automatically** and **Draft accepted** together make up the direct resolution rate. Drafts your team has not answered yet are not counted.
 
 ## Who handled your customer support conversations
 
-**Who handled your customer support conversations** puts every conversation in exactly one group:
+**Who handled your customer support conversations** is counted per conversation, and puts every conversation in exactly one group:
 
 | Group | What happened |
 |---|---|
@@ -75,18 +48,4 @@ Switch between **All**, **Not escalated** and **Escalated** to see each part on 
 | **AI assisted** | The AI agent replied, drafted or escalated, and the conversation went to your team |
 | **Human only** | Your team handled the conversation alone. The AI agent was not involved |
 
-In the example:
-
-- **Anna** is **AI only**. The agent handled her conversation from start to finish.
-- **Ben** and **Chloe** are **AI assisted**. The agent drafted the answer, and your team sent it.
-- **David** is **Human only**.
-
-**Human only** appears when you show **All messages** for all agents. With **Minimal took part**, or a single agent selected, the card shows only the conversations the AI agent took part in.
-
-Direct resolution rate counts **agent messages**. AI only counts the **conversations** the agent took part in.
-
-## Good to know
-
-- **Billable tickets** follow billing dates and cover every channel, so they do not match the conversation counts.
-- **Actions** are the actions the agent wanted to carry out, such as cancelling an order or changing an address, with the share the agent executed on its own.
-- **Lookups** are how many times the agent looked up information, such as an order status, with the share that worked.
+**Human only** is counted only when you view **All messages** for all agents.
