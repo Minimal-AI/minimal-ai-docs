@@ -1,0 +1,99 @@
+---
+title: "eDesk"
+description: "Connect eDesk to Minimal AI"
+---
+
+Connecting eDesk lets your AI agents read new customer messages in eDesk and answer them in the same ticket, either as a draft for your team to review or as a reply to the customer.
+
+## How it works
+
+- **Minimal AI checks eDesk** for new messages every 2 minutes on the channels you assign to an agent. It only picks up messages that arrive after you connect.
+- **One eDesk user** writes everything. Minimal AI adds every note and reply as the user whose API token you connect.
+- **Draft mode first.** With automation off, Minimal AI only adds notes to the ticket. Nothing reaches the customer until you turn automation on.
+
+## What you'll need
+
+- An eDesk plan that includes **API access**. An eDesk admin should see **Settings \> API Tokens**. If it isn't there, ask eDesk to enable API access. It usually needs the Enterprise plan or the eDesk Connector add-on.
+- Admin rights in eDesk to add a user.
+
+## Step 1: Create a dedicated eDesk user
+
+In eDesk, add a user for Minimal AI, for example `Minimal AI`.
+
+<Warning>
+  Minimal AI writes every note and reply as this user. Your team should never reply to customers by hand as this user.
+</Warning>
+
+## Step 2: Create an API token
+
+<Steps>
+  <Step title="Log in as the new user">
+    Log in to eDesk as the `Minimal AI` user you created in Step 1.
+  </Step>
+  <Step title="Open API Tokens">
+    Open **Settings \> API Tokens** and create a new token.
+  </Step>
+  <Step title="Choose access and expiry">
+    Give the token full access and pick the longest expiry eDesk offers.
+  </Step>
+  <Step title="Copy the token">
+    Copy the token when eDesk shows it.
+  </Step>
+</Steps>
+
+<Note>
+  When the token expires, Minimal AI stops seeing new tickets until you enter a new token. Note the expiry date and create a new token before it.
+</Note>
+
+## Step 3: Connect in Minimal AI
+
+<Steps>
+  <Step title="Add the integration">
+    Go to [Dashboard \> Integrations](https://gominimal.ai/dashboard/integrations), click **Add an integration \> eDesk**, enter a name for the integration, paste your token and click **Connect**.
+  </Step>
+  <Step title="Check the confirmation">
+    Minimal AI confirms the number of eDesk channels it found and shows **Minimal writes as** followed by the name of your eDesk user. Check that this is the dedicated user from Step 1.
+  </Step>
+</Steps>
+
+<Warning>
+  Treat the token like a password. Only paste it into Minimal AI's eDesk integration, and never send it by email, chat or a support ticket.
+</Warning>
+
+## Step 4: Assign channels to an agent
+
+Assign your eDesk channels to an AI agent. Start with automation off (draft mode):
+
+- Minimal AI adds an internal note and a draft note to the ticket.
+- Nothing reaches the customer.
+
+Review the drafts in eDesk, and turn automation on only when they look right.
+
+## Step 5: Turn on automation
+
+With automation on, Minimal AI replies to the customer, tags the ticket and closes it.
+
+Once a member of your team has replied on a ticket, Minimal AI only leaves a note on that ticket and no longer replies to the customer.
+
+## Good to know
+
+- **New messages only.** Minimal AI picks up messages that arrive after you connect. Older tickets are not answered.
+- **Timing.** Minimal AI checks eDesk every 2 minutes, so a new message can take up to a few minutes to get a note or reply.
+- **New or removed channels.** Use **Refresh** on the eDesk connection in Minimal AI to update the channel list.
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="I don't see Settings > API Tokens in eDesk">
+    Your eDesk plan doesn't include API access yet. Ask eDesk to enable it. It usually needs the Enterprise plan or the eDesk Connector add-on.
+  </Accordion>
+  <Accordion title="Notes or replies show the wrong eDesk user">
+    Minimal AI writes as the user who created the token. Create a new token while logged in as the dedicated `Minimal AI` user and connect it again.
+  </Accordion>
+  <Accordion title="Minimal AI stopped picking up new tickets">
+    Check whether the token has expired. Create a new token as the dedicated user and enter it in Minimal AI.
+  </Accordion>
+  <Accordion title="A channel is missing">
+    Use **Refresh** on the eDesk connection in Minimal AI, then assign the channel to an agent.
+  </Accordion>
+</AccordionGroup>
