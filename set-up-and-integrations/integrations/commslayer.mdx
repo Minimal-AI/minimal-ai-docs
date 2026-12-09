@@ -17,6 +17,11 @@ It takes about 10 minutes.
 
 - A Commslayer account with **admin** rights (needed for integration tokens and rules).
 - An email inbox, or a Facebook page inbox for Facebook and Instagram, connected in Commslayer.
+- A Commslayer **usage-based plan with billing enabled**, if Minimal AI should send replies automatically.
+
+<Warning>
+  Commslayer only lets integrations send replies on a usage-based plan with billing enabled. Without it, Commslayer refuses every reply Minimal AI sends, so customers get no answer. Enable it in Commslayer before you switch an agent to automatic replies. Review mode, where Minimal AI adds its suggested answer as a private note, works on every plan.
+</Warning>
 
 ## Step 1: Create an integration token
 
@@ -81,7 +86,7 @@ Make sure the rule is on the **Active** tab. To stop Minimal AI, switch the rule
 ## Step 4: Test it
 
 1. Send a test email to the inbox from a mailbox you control, and let it reach your rule. For a Facebook or Instagram inbox, send a DM to your page from a personal account.
-2. Within a minute or two Minimal AI answers in the Commslayer conversation. If your agent is in review mode, it adds its suggested answer as a private note instead.
+2. Within a minute or two Minimal AI answers in the Commslayer conversation. If your agent is in review mode, it adds its suggested answer as a private note instead. If you see a private note but automatic replies never arrive, check your Commslayer plan (see [What you'll need](#what-youll-need)).
 3. Reply as a teammate in the same conversation to confirm Minimal AI does not answer it again.
 
 <Tip>
@@ -107,6 +112,9 @@ Make sure the rule is on the **Active** tab. To stop Minimal AI, switch the rule
   </Accordion>
   <Accordion title="Minimal AI does not answer">
     Check that the rule is active and uses the exact webhook URL from the connection, that the inbox in the rule is one you connected, and that a published, active agent is assigned to that inbox. If Commslayer's own AI is still handling the conversation, Minimal AI waits.
+  </Accordion>
+  <Accordion title="Minimal AI adds notes but never sends a reply">
+    Commslayer refuses replies sent by integrations unless your account is on a usage-based plan with billing enabled. Enable it in your Commslayer billing settings; replies go out from the next conversation. Until then, keep the agent in review mode so your team sees its suggested answers as private notes.
   </Accordion>
   <Accordion title="I need a new webhook URL">
     Disconnect the Commslayer connection in Minimal AI and connect it again. Then update your rule with the new URL.
