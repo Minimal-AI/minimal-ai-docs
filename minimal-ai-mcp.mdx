@@ -1,45 +1,74 @@
 ---
-title: "Minimal AI MCP (Coming soon)"
-description: "Connect Minimal AI to the AI tools you already use, to improve your AI Agents and understand your support"
+title: "Minimal AI MCP"
+description: "Connect Claude or ChatGPT to Minimal AI, to improve your AI Agents and understand your support"
 ---
 
 ## What the Minimal AI MCP is
 
-The Minimal AI MCP is a [Model Context Protocol](https://modelcontextprotocol.io) server for your Minimal AI workspace. It lets the AI assistants you already work in, such as Claude, ChatGPT, or Cursor, connect directly to your Minimal AI setup, so you can work on your agents and your support data without leaving the tool you're in.
+The Minimal AI MCP is a [Model Context Protocol](https://modelcontextprotocol.io) server for your Minimal AI workspace. It connects the AI assistant you already use, such as Claude or ChatGPT, directly to your Minimal AI setup.
 
-It will serve two purposes:
+Teams that use the MCP automate much more of their support. Your own assistant already knows your business, and with the MCP it can put that context to work in Minimal. It signs in with your Minimal account and works with that account's permissions. No API keys, no configuration files.
 
 <CardGroup cols={2}>
-  <Card title="A gateway to improve your AI Agents" icon="wand-magic-sparkles">
-    Review and refine how your [AI Agents](/set-up-and-integrations/ai-agents) behave: their [protocols](/training/protocols), [actions](/training/actions), and [automation](/training/automation) settings, from any MCP-compatible assistant.
+  <Card title="Improve your AI Agents" icon="wand-magic-sparkles">
+    Change your [protocols](/training/protocols), [actions](/training/actions), [automation](/training/automation) and agent settings by just asking.
   </Card>
-  <Card title="Understand your support and insights" icon="chart-line">
-    Ask questions about your tickets, [performance](/analytics), and trends, and get answers drawn from your live Minimal AI data.
+  <Card title="Analyse your support" icon="chart-line">
+    Ask questions about your tickets, [performance](/analytics) and trends, answered from your live Minimal AI data.
   </Card>
 </CardGroup>
 
-## A gateway to improve your AI Agents
+## Connect
 
-The MCP brings the improvement loop you know from the [AI Manager](/ai-manager) into your own AI tools. You will be able to:
+<Tabs>
+  <Tab title="Claude">
+    1. In Claude (web), go to **Customize**, **Connectors**, **Add custom connector**. See [Claude's guide](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp).
+    2. Fill in:
+       - Server URL: `https://mcp.gominimal.ai/mcp`
+       - OAuth Client ID: `qv8vOpyD4hxwLaxk`
+    3. Sign in with your Minimal account and choose your organisation on the consent screen.
+  </Tab>
+  <Tab title="ChatGPT">
+    1. In ChatGPT (web), go to **Plugins**, **+**, **Add custom MCP server**, and choose **OAuth**. See [ChatGPT's guide](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt).
+    2. Fill in:
+       - Server URL: `https://mcp.gominimal.ai/mcp`
+       - OAuth Client ID: `5FHcfAbOl3mru2D9`
+    3. Sign in with your Minimal account and choose your organisation on the consent screen.
+  </Tab>
+</Tabs>
 
-- **Diagnose a ticket.** Ask why a ticket was answered a certain way, drafted, escalated, or not automated.
-- **Find what to fix.** Surface knowledge gaps, avoidable escalations, and automation opportunities from your recent tickets.
-- **Propose changes.** Draft updates to protocols and agent instructions, so you can review them before they take effect.
+A good first test: *"Which Minimal organisations can you see?"*
 
 <Note>
-  Changes will follow the same safe review flow as in the dashboard: protocol edits are versioned, and nothing takes effect until you publish it.
+  Using a Claude or ChatGPT account for your whole team? An admin probably needs to add or allow the connector first.
 </Note>
 
-## Understand your support and insights
+## Improve your AI Agents
 
-The MCP also turns your support data into something you can ask questions about, alongside your other work. You will be able to:
+Ask in your own words. For example:
 
-- **Review performance.** Pull your [direct resolution rate, automation rate, and billable tickets](/analytics) per agent and over time.
-- **Spot trends.** See which topics customers are contacting you about, and how that changes week to week.
-- **Combine context.** Bring Minimal AI insights into the same conversation as your other data and documents, for reporting or planning.
+- *"Never promise a delivery date. Say when the order was shipped instead."*
+- *"Add a protocol for damaged parcels."*
+- *"Why was this ticket escalated instead of answered?"*
 
-## Stay up to date
+Your assistant can read your setup and change settings, rules, prompts and protocols, exactly as you would in the dashboard.
+
+<Note>
+  New protocols stay drafts until someone with publish permission makes them live. This is v1, so check every change your assistant suggests before you rely on it.
+</Note>
+
+## Analyse your support
+
+The MCP is also a quick way to understand what is happening in your support:
+
+- *"Analyse last month's tickets. Why do customers contact us most?"*
+- *"Which tickets end up with our team most often, and what is missing in our protocols?"*
+- *"What should we automate next?"*
+
+You can bring these insights into the same conversation as your other data and documents, for reporting or planning.
+
+## Feedback
 
 <Tip>
-  Want early access, or have a use case you'd like the MCP to support? Let us know through the [AI Manager](https://gominimal.ai/dashboard/ai-manager) or your Minimal AI contact.
+  Questions, or a use case you'd like the MCP to support? Let us know through the [AI Manager](https://gominimal.ai/dashboard/ai-manager) or your Minimal AI contact.
 </Tip>
