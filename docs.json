@@ -99,7 +99,8 @@
           {
             "group": "AI Agents",
             "pages": [
-              "set-up-and-integrations/ai-agents"
+              "set-up-and-integrations/ai-agents",
+              "set-up-and-integrations/ticket-tags"
             ]
           },
           {

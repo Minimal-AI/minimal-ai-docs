@@ -1,0 +1,104 @@
+---
+title: "Ticket tags"
+description: "Let Minimal AI tag every ticket it handles, so you can see its work in your helpdesk's views and reports"
+---
+
+Minimal AI can add tags to each ticket that show what it did: sent an answer, wrote a draft, handed the ticket to your team, or left it alone. Use them to build a view of tickets that need your team, or a report on how Minimal AI is doing, without leaving your helpdesk.
+
+Ticket tags are **off by default**. You switch them on per agent.
+
+## What each tag means
+
+| Tag | Meaning |
+| --- | --- |
+| `minimal-touched` | Minimal handled the ticket. It comes with every other tag. |
+| `minimal-replied` | Minimal sent an answer to the customer. |
+| `minimal-draft` | Minimal wrote an answer for your team to review, and did not send it. |
+| `minimal-escalated` | Minimal handed the ticket to your team. |
+| `minimal-no-reply` | Minimal decided the message needed no answer. |
+
+## Which tags a ticket can get
+
+Minimal AI adds tags after each customer message it handles. `minimal-touched` is always one of them.
+
+| What happened | Tags added |
+| --- | --- |
+| Minimal AI answered the customer | `minimal-touched`, `minimal-replied` |
+| Minimal AI left a draft for your team | `minimal-touched`, `minimal-draft` |
+| Minimal AI handed the ticket to your team | `minimal-touched`, `minimal-escalated` |
+| Minimal AI handed the ticket over and left a draft | `minimal-touched`, `minimal-escalated`, `minimal-draft` |
+| The message needed no answer, such as an automatic notification | `minimal-touched`, `minimal-no-reply` |
+
+If the only message the customer gets is that a colleague will take over, the ticket gets `minimal-escalated` and not `minimal-replied`.
+
+Tags add up over a conversation. For example, a customer asks where order 1001 is and Minimal AI answers. The customer then asks for an exception to the return policy, and Minimal AI hands the ticket to your team. The ticket now has `minimal-touched`, `minimal-replied` and `minimal-escalated`.
+
+## Supported helpdesks
+
+- [Zendesk](/set-up-and-integrations/integrations/zendesk)
+- [Gorgias](/set-up-and-integrations/integrations/gorgias)
+- [Freshdesk](/set-up-and-integrations/integrations/freshdesk)
+- [Trengo](/set-up-and-integrations/integrations/trengo)
+- [Intercom](/set-up-and-integrations/integrations/intercom)
+- [Richpanel](/set-up-and-integrations/integrations/richpanel)
+- [Commslayer](/set-up-and-integrations/integrations/commslayer)
+
+Some helpdesks call tags **labels**. If an agent works in several helpdesks, only tickets in the supported ones are tagged. The setting names the ones that are not.
+
+<Note>
+  For Commslayer, an admin must first open the Commslayer connection in [Dashboard \> Integrations](https://gominimal.ai/dashboard/integrations) and click **Authorize native access**. Until then the setting can't be switched on for an agent that only works in Commslayer.
+</Note>
+
+## Switch ticket tags on
+
+<Tabs>
+  <Tab title="In the dashboard">
+    <Steps>
+      <Step title="Open your agent">
+        Go to [Dashboard \> Agents](https://gominimal.ai/dashboard/agents) and open the agent.
+      </Step>
+      <Step title="Find the setting">
+        Open the **Automation** tab and go to **Advanced**.
+      </Step>
+      <Step title="Switch it on">
+        Switch on **Add Minimal tags to tickets** and save the agent. If you don't see the setting, the agent has no channel from a supported helpdesk.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="With the AI Manager">
+    Ask the [AI Manager](https://gominimal.ai/dashboard/ai-manager), for example:
+
+    - _"Switch on Minimal ticket tags for my Support agent."_
+    - _"Which of my agents add Minimal tags to tickets?"_
+
+    If the agent's helpdesk doesn't support tags, the AI Manager tells you why it can't switch them on.
+  </Tab>
+</Tabs>
+
+Tags are added to tickets Minimal AI handles from then on. Earlier tickets are not tagged. You can switch the setting off again at any time, and tags already on tickets stay there.
+
+## Use the tags in views and reports
+
+In your helpdesk, create a view or report that filters on a tag:
+
+| You want to see | Filter on |
+| --- | --- |
+| Tickets handed to your team | Tag is `minimal-escalated`, status is open |
+| Drafts waiting for review | Tag is `minimal-draft`, status is open |
+| Tickets Minimal AI answered without handing over | Tag is `minimal-replied`, tag is not `minimal-escalated` |
+| Everything Minimal AI handled | Tag is `minimal-touched` |
+
+For a share, divide one count by another. With made-up numbers: if 400 tickets have `minimal-touched` this month and 100 of them have `minimal-escalated`, Minimal AI handed over 25% of the tickets it handled.
+
+<Tip>
+  Tags are never removed. A ticket keeps `minimal-draft` after your team has sent the draft, so combine the tag with the ticket status to see only open work.
+</Tip>
+
+## Good to know
+
+- **Tags are only added, never removed.** Tags from your team and your own rules stay as they are.
+- **The names are fixed.** You can't rename the tags or choose only some of them.
+- **Freshdesk needs its required fields filled in.** If a ticket has empty required fields, Freshdesk refuses the update and the ticket gets none of the tags.
+- **Routing rules that check ticket tags.** If you use Minimal AI's routing rules for a helpdesk and one of them checks ticket tags, tickets routed by those rules get no Minimal tags.
+- **Storefront chats are not tagged.** The tags are for tickets in your helpdesk.
+- **Answers always come first.** If your helpdesk doesn't accept the tags, the answer, draft or handover still goes through and the ticket stays without the new tags.
